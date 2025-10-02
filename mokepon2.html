@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mokepon</title>
+    <script src="./js/mokepon2.js"></script>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <h1>MOKEPON ! 🔥💧🌱</h1>
+
+    <section id="seleccionar-mascota">
+        <h2>Elige tu mascota: </h2>
+
+
+        <label for="hipodoge">Hipodoge</label>
+        <input type="radio" name="mascota" id="hipodoge" value="Hipodoge"/>
+
+        <label for="capipepo">Capipepo</label>
+        <input type="radio" name="mascota" id="capipepo" value="Capipepo"/>
+
+        <label for="ratigueya">Ratigueya</label>
+        <input type="radio" name="mascota" id="ratigueya" value="Ratigueya"/>
+
+        <button id="boton-mascota">seleccionar</button>
+        <p id="output"></p>
+
+
+    </section>
+    
+    <section id="seleccionar-ataque">
+        <h2>Elige tu ataque: </h2>
+        <!--Con span podemos tener datos dinamicos-->
+        <p>Tu mascota <span id="mascota-jugador"></span> tiene <span>3</span> vidas</p>
+        <p>la mascota <span id="mascota-enemigo"></span> del enemigo tiene <span>3</span> vidas</p>
+        <P>
+            <button id="boton-fuego">Fuego 🔥</button>
+            <button id="boton-agua">Agua 💧</button>
+            <button id="boton-tierra">Tierra 🌱</button>
+        </P>
+
+    </section>
+
+    <section id="mensajes">
+        <p>Tu mascota atacó con Fuego, la mascota del enemigo atacó con Tierra - Ganaste !!🥇🥇🥇</p>
+    </section>
+
+    <section id="reiniciar">
+        <button id="boton-reiniciar">Reiniciar</button>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mokepon 🔥💧🌱</title>
+
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <section id="seleccionar-mascota">
+        <h1 class="titulo" >Mokepon</h1>
+        <h2 class="subtitulo">Elige tu mascota: </h2>
+
+        <div id="contenedorTarjetas" class="tarjetas">
+        
+        </div>
+
+        <button id="boton-mascota">seleccionar</button>
+    </section>
+
+    <section id="ver-mapa">
+        <h2 class="subtitulo" >Recorre el mapa con tu Mokepon</h2>
+        <canvas id="mapa"></canvas>
+        <button onmouseup="detenerMovimiento()" onmousedown="moverArriba()">Arriba</button>
+        <div>
+            
+            <button onmouseup="detenerMovimiento()" onmousedown="moverIzquierda()">Izquierda</button>
+            <button onmouseup="detenerMovimiento()" onmousedown="moverAbajo()">Abajo</button>
+            <button onmouseup="detenerMovimiento()" onmousedown="moverDerecha()">Derecha</button>
+        </div>
+
+    </section>
+    
+    <section id="seleccionar-ataque">
+
+        <h1 class="titulo" >Mokepon</h1>
+        <h2 class="subtitulo">Elige tu ataque: </h2>
+
+        <div id="contenedorAtaques" class="tarjetas-ataques">
+
+        </div>
+        
+
+            <div id="mensajes">
+                <p id="resultado">Suerte</p>
+
+                <section id="reiniciar">
+                    <button id="boton-reiniciar">Reiniciar</button>
+                </section>
+            </div>
+            
+            <div class="ataques">
+                <div class="ataques-jugador">
+                    <!-- <div class="datos-jugador"> -->
+                        <p id="vidas-jugador">0</p>
+                        <p id="mascota-jugador"></p>
+                        <!--Con span podemos tener datos dinamicos. Creo que con todas las etiquetas podemos volverlas dinamicas-->
+                        <div id="ataques-del-Jugador"></div>
+                    </div>
+                    <div class="ataques-enemigo">
+                        <p id="vidas-enemigo">0</p>
+                        <p id="mascota-enemigo"></p>
+                        <div id="ataques-del-enemigo"></div>
+                    </div>
+                </div>
+            <!-- </div> -->
+
+    </section>
+    <!-- Cargar primero la estructura de la página y después la parte de Js es una buena práctica ya que los recursos / elementos son cargados de forma más rápida (html/css). -->
+    <script src="./js/mokepon_cambios.js"></script>
+</body>
+</html>
