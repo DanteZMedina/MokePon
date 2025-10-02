@@ -19,4 +19,4 @@ Cabe destacar que este es uno de mis primeros proyectos de hace ya varios años 
 
 ✅ FavIcon personalizado MOKEPON ! 🔥💧🌱
 
-
+Para usar, descargar el proyecto e inicializar desde mokepon.html
